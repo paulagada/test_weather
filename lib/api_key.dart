@@ -1,0 +1,1 @@
+const String weatherApiKey = 'ff39fa0d417e4952be0112541251710';
